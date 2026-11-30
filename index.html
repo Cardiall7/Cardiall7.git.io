@@ -4,19 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Davi Cardeal | Portfólio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Portfólio de Davi Cardeal, estudante de Desenvolvimento de Sistemas e Administração com ServiceNow.">
+    <meta name="theme-color" content="#023E71">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <a href="#inicio" class="logo">DAVI <span>CARDEAL.</span></a>
-        <nav>
+        <a href="#inicio" class="marca" aria-label="Davi Cardeal, início">
+            <img src="logo-cardeal.png" alt="Cardeal">
+        </a>
+        <nav aria-label="Principal">
             <a href="#sobre">Sobre</a>
             <a href="#formacao">Formação</a>
             <a href="#projetos">Projetos</a>
             <a href="#hobbies">Hobbies</a>
             <a href="#contato">Contato</a>
-            <a href="#redes">Redes Sociais</a>
+            <a href="#redes">Redes sociais</a>
         </nav>
         <a href="#contato" class="botao">Contato</a>
     </header>
@@ -24,200 +37,252 @@
     <main>
         <section id="inicio" class="inicio">
             <div class="inicio-texto">
-                <p class="mini-titulo"><i class="fa-solid fa-code"></i> DESENVOLVIMENTO DE SISTEMAS</p>
-                <h1>DAVI<br><span>CARDEAL.</span></h1>
-                <p class="descricao">Olá! Eu sou <strong>Davi Cardeal</strong>, estudante e apaixonado por tecnologia, projetos e novos desafios.</p>
+                <h1>Davi Cardeal</h1>
+                <p class="descricao">Olá! Eu sou <strong>Davi Cardeal</strong>, estudante de Desenvolvimento de Sistemas e apaixonado por tecnologia, projetos e novos desafios.</p>
                 <div class="botoes">
                     <a href="#sobre" class="botao">Conheça meu perfil <i class="fa-solid fa-arrow-down"></i></a>
                     <a href="#projetos" class="botao-secundario">Ver projetos</a>
                 </div>
             </div>
-            <div class="foto-inicio">
-                <div class="brilho"></div>
-                <div class="forma"></div>
-                <img src="cerd7.png" alt="Davi Cardeal">
-                <div class="badge"><i class="fa-solid fa-laptop-code"></i> Em formação</div>
+            <div class="palco">
+                <div class="chip"><i class="fa-solid fa-laptop-code"></i> Em formação</div>
+                <div class="arco">
+                    <img src="foto-davi.jpg" alt="Davi Cardeal de camisa social, tirando uma selfie no espelho">
+                </div>
             </div>
         </section>
 
         <section id="sobre" class="sobre">
-            <div class="titulo">
-                <p>CONHEÇA UM POUCO MAIS</p>
-                <h2>SOBRE <span>MIM.</span></h2>
-            </div>
-            <div class="sobre-conteudo">
-                <div class="sobre-foto">
-                    <img src="cardeal_fino02.png" alt="Davi Cardeal">
-                </div>
-                <div class="sobre-texto">
-                    <h3>MUITO PRAZER,<br><span>SOU DAVI CARDEAL.</span></h3>
-                    <p>Eu me chamo <strong>Davi Cardeal</strong> conhecido como <strong> Cardeal </strong>, tenho 17 anos e estou no segundo ano do Ensino Médio. Atualmente estudo <strong>Desenvolvimento de Sistemas</strong> e Administração com ServiceNow.</p>
-                    <p>Já trabalhei em um lava-rápido, experiência que me ajudou a desenvolver responsabilidade e dedicação. Sou uma pessoa eficiente, gosto de trabalhar em grupo e estou sempre disposto a aprender coisas novas.</p>
-                    <div class="qualidades">
-                        <div><i class="fa-solid fa-users"></i> Trabalho em equipe</div>
-                        <div><i class="fa-solid fa-bolt"></i> Eficiência</div>
-                        <div><i class="fa-solid fa-lightbulb"></i> Vontade de aprender</div>
+            <div class="conteudo">
+                <div class="sobre-grid">
+                    <div class="sobre-foto">
+                        <img src="foto-sobre.jpg" alt="Davi Cardeal sorrindo em uma selfie">
+                    </div>
+                    <div class="sobre-texto">
+                        <h2>Muito prazer, sou Davi Cardeal.</h2>
+                        <p>Eu me chamo <strong>Davi Cardeal</strong>, conhecido como <strong>Cardeal</strong>, tenho 17 anos e estou no segundo ano do Ensino Médio. Atualmente estudo <strong>Desenvolvimento de Sistemas</strong> e Administração com ServiceNow.</p>
+                        <p>Já trabalhei em um lava-rápido, experiência que me ajudou a desenvolver responsabilidade e dedicação. Sou uma pessoa eficiente, gosto de trabalhar em grupo e estou sempre disposto a aprender coisas novas.</p>
+                        <ul class="qualidades">
+                            <li><i class="fa-solid fa-users"></i> Trabalho em equipe</li>
+                            <li><i class="fa-solid fa-bolt"></i> Eficiência</li>
+                            <li><i class="fa-solid fa-lightbulb"></i> Vontade de aprender</li>
+                        </ul>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="formacao" class="formacao">
-            <div class="titulo">
-                <p>MINHA TRAJETÓRIA</p>
-                <h2>MINHA <span>FORMAÇÃO.</span></h2>
-            </div>
-            <div class="timeline">
-                <div class="formacao-card">
-                    <div class="icone"><i class="fa-solid fa-school"></i></div>
-                    <div>
-                        <span class="status concluido">CONCLUÍDO</span>
-                        <h3>Ensino Fundamental</h3>
-                        <p>Formação escolar concluída.</p>
-                    </div>
-                </div>
-                <div class="formacao-card">
-                    <div class="icone"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <div>
-                        <span class="status cursando">CURSANDO</span>
-                        <h3>Ensino Médio</h3>
-                        <p>Atualmente no 2º ano do Ensino Médio.</p>
-                    </div>
-                </div>
-                <div class="formacao-card">
-                    <div class="icone"><i class="fa-solid fa-code"></i></div>
-                    <div>
-                        <span class="status cursando">CURSANDO</span>
-                        <h3>Desenvolvimento de Sistemas</h3>
-                        <p>Estudando programação, criação de sites, banco de dados e desenvolvimento de projetos.</p>
-                    </div>
-                </div>
-                <div class="formacao-card">
-                    <div class="icone"><i class="fa-solid fa-briefcase"></i></div>
-                    <div>
-                        <span class="status cursando">EM FORMAÇÃO</span>
-                        <h3>Administração com ServiceNow</h3>
-                        <p>Aprendendo conhecimentos voltados para administração e tecnologia.</p>
-                    </div>
-                </div>
+            <div class="conteudo">
+                <h2>Minha formação</h2>
+                <p class="intro">Onde estudei e o que estou aprendendo.</p>
+
+                <ol class="trilha">
+                    <li class="etapa feito">
+                        <div class="etapa-card">
+                            <div class="icone"><i class="fa-solid fa-school"></i></div>
+                            <div>
+                                <span class="status concluido">Concluído</span>
+                                <h3>Ensino Fundamental</h3>
+                                <p>Formação escolar concluída.</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="etapa">
+                        <div class="etapa-card">
+                            <div class="icone"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="status cursando">Cursando</span>
+                                <h3>Ensino Médio</h3>
+                                <p>Atualmente no 2º ano do Ensino Médio.</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="etapa">
+                        <div class="etapa-card">
+                            <div class="icone"><i class="fa-solid fa-code"></i></div>
+                            <div>
+                                <span class="status cursando">Cursando</span>
+                                <h3>Desenvolvimento de Sistemas</h3>
+                                <p>Estudando programação, criação de sites, banco de dados e desenvolvimento de projetos.</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="etapa feito">
+                        <div class="etapa-card">
+                            <div class="icone"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <span class="status concluido">Curso concluído</span>
+                                <h3>Administração com ServiceNow</h3>
+                                <p>Curso Administração de Sistemas ServiceNow (CSA) no SENAI Jaguariúna, com 32 horas, de 10/08/2026 a 05/10/2026.</p>
+
+                                <figure class="certificado">
+                                    <button type="button" class="cert-abrir" aria-label="Ampliar certificado de conclusão">
+                                        <img src="certificado-servicenow.png" alt="Certificado de conclusão do curso de Administração com ServiceNow"
+                                             onerror="this.closest('.certificado').classList.add('sem-arquivo')">
+                                        <span class="cert-lupa"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar</span>
+                                    </button>
+                                    <div class="cert-vazio"><i class="fa-solid fa-certificate"></i> Certificado em breve</div>
+                                    <figcaption>Certificado de conclusão, SENAI Jaguariúna</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
             </div>
         </section>
 
         <section id="projetos" class="projetos">
-            <div class="titulo">
-                <p>TRABALHOS E IDEIAS</p>
-                <h2>MEUS <span>PROJETOS.</span></h2>
-            </div>
-            <div class="projetos-grid">
-                <div class="projeto-card">
-                    <div class="projeto-topo">
-                        <i class="fa-solid fa-chart-line"></i>
-                        <span>PROJETO ESCOLAR</span>
-                    </div>
-                    <h3>Shark Tank</h3>
-                    <p>Projeto desenvolvido para apresentação de uma ideia e solução criada em equipe.</p>
-                    <a href="PowerPoint SESI Esporte Amparo.pdf" target="_blank" class="link-projeto">Ver apresentação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                </div>
+            <div class="conteudo">
+                <h2>Projetos e empresas</h2>
+                <p class="intro">Trabalhos da escola e os negócios que construí.</p>
 
-                <div class="projeto-card">
-                    <div class="projeto-topo">
-                        <i class="fa-solid fa-shirt"></i>
-                        <span>LOJA DE ROUPAS</span>
-                    </div>
-                    <h3>RAVI'S</h3>
-                    <p>Projeto da minha loja de roupas, pensado para apresentar produtos e criar uma experiência moderna.</p>
-                    <a href="https://ravis-app.base44.app" class="link-projeto">Site <i class="fa-solid fa-arrow-right"></i></a>
+                <div class="projetos-grid">
+                    <article class="projeto-card">
+                        <div class="projeto-topo">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Projeto escolar</span>
+                        </div>
+                        <div class="projeto-corpo">
+                            <h3>Shark Tank</h3>
+                            <p>Projeto desenvolvido para apresentação de uma ideia e solução criada em equipe.</p>
+                            <a href="PowerPoint SESI Esporte Amparo.pdf" target="_blank" rel="noopener" class="link-projeto">Ver apresentação <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-topo">
+                            <i class="fa-solid fa-shirt"></i>
+                            <span>Minha loja</span>
+                        </div>
+                        <div class="projeto-corpo">
+                            <h3>RAVI'S</h3>
+                            <p>Projeto da minha loja de roupas, pensado para apresentar produtos e criar uma experiência moderna.</p>
+                            <a href="https://ravis-app.base44.app" target="_blank" rel="noopener" class="link-projeto">Visitar o site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-topo">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <span>Minha empresa</span>
+                        </div>
+                        <div class="projeto-corpo">
+                            <h3>DTE Software</h3>
+                            <p>Criada com dois amigos, Thigo e Enzo (DTE vem das iniciais dos nossos nomes). Criamos sites profissionais, rápidos e feitos sob medida para empresas que ainda não estão na internet.</p>
+                            <a href="https://dtesoftwars.com.br/" target="_blank" rel="noopener" class="link-projeto">Visitar o site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section id="hobbies" class="hobbies">
-            <div class="titulo">
-                <p>FORA DA TECNOLOGIA</p>
-                <h2>MEUS <span>HOBBIES.</span></h2>
-            </div>
-            <div class="hobbies-grid">
-                <div class="hobby-card">
-                    <div class="hobby-icone"><i class="fa-solid fa-gamepad"></i></div>
-                    <h3>VIDEO GAME</h3>
-                    <p>Gosto de jogar video game e aproveitar meu tempo livre conhecendo novos jogos.</p>
-                </div>
+            <div class="conteudo">
+                <h2>Meus hobbies</h2>
+                <p class="intro">O que faço fora da tecnologia.</p>
 
-                <div class="hobby-card">
-                    <div class="hobby-icone"><i class="fa-solid fa-futbol"></i></div>
-                    <h3>JOGAR BOLA</h3>
-                    <p>O futebol é um dos meus principais hobbies e uma forma de me divertir.</p>
-                </div>
-
-                <div class="hobby-card">
-                    <div class="hobby-icone"><i class="fa-solid fa-microphone-lines"></i></div>
-                    <h3>SONOPLASTA</h3>
-                    <p>Gosto de cuidar do som da igreja, regulando a mesa de som e os microfones, além de resolver problemas como microfonia e outros ajustes.</p>
+                <div class="hobbies-grid">
+                    <div class="hobby">
+                        <div class="hobby-icone"><i class="fa-solid fa-gamepad"></i></div>
+                        <h3>Video game</h3>
+                        <p>Gosto de jogar video game e aproveitar meu tempo livre conhecendo novos jogos.</p>
+                    </div>
+                    <div class="hobby">
+                        <div class="hobby-icone"><i class="fa-solid fa-futbol"></i></div>
+                        <h3>Jogar bola</h3>
+                        <p>O futebol é um dos meus principais hobbies e uma forma de me divertir.</p>
+                    </div>
+                    <div class="hobby">
+                        <div class="hobby-icone"><i class="fa-solid fa-microphone-lines"></i></div>
+                        <h3>Sonoplasta</h3>
+                        <p>Gosto de cuidar do som da igreja, regulando a mesa de som e os microfones, além de resolver problemas como microfonia e outros ajustes.</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="contato" class="contato">
-            <div class="titulo">
-                <p>VAMOS CONVERSAR?</p>
-                <h2>FALA <span>COMIGO.</span></h2>
-            </div>
-            <div class="contato-box">
+        <section id="contato" class="contato escuro">
+            <div class="conteudo estreito">
+                <h2>Fala comigo</h2>
+                <p class="intro">Mande uma mensagem e eu respondo assim que possível.</p>
+
                 <form>
                     <div class="linha">
                         <div>
-                            <label>Nome</label>
-                            <input type="text" placeholder="Digite seu nome" required>
+                            <label for="nome">Nome</label>
+                            <input id="nome" type="text" placeholder="Digite seu nome" required>
                         </div>
                         <div>
-                            <label>E-mail</label>
-                            <input type="email" placeholder="Digite seu e-mail" required>
+                            <label for="email">E-mail</label>
+                            <input id="email" type="email" placeholder="Digite seu e-mail" required>
                         </div>
                     </div>
-                    <label>Telefone</label>
-                    <input type="tel" placeholder="Digite seu telefone">
-                    <label>O que você quer falar?</label>
-                    <textarea placeholder="Escreva sua mensagem..." required></textarea>
-                    <button type="submit">ENVIAR MENSAGEM <i class="fa-solid fa-paper-plane"></i></button>
+                    <label for="tel">Telefone</label>
+                    <input id="tel" type="tel" placeholder="Digite seu telefone">
+                    <label for="msg">O que você quer falar?</label>
+                    <textarea id="msg" placeholder="Escreva sua mensagem..." required></textarea>
+                    <button type="submit">Enviar mensagem <i class="fa-solid fa-paper-plane"></i></button>
                 </form>
             </div>
         </section>
 
         <section id="redes" class="redes-section">
-            <div class="titulo">
-                <p>ME ENCONTRE TAMBÉM</p>
-                <h2>REDES <span>SOCIAIS.</span></h2>
-            </div>
-            <div class="redes-grid">
-                <a href="https://www.instagram.com/cardiall7/" target="_blank" class="rede-card">
-                    <i class="fa-brands fa-instagram"></i>
-                    <div>
-                        <h3>Instagram</h3>
-                        <p>@cardiall7</p>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square seta"></i>
-                </a>
-                <a href="https://github.com/Cardiall7" target="_blank" class="rede-card">
-                    <i class="fa-brands fa-github"></i>
-                    <div>
-                        <h3>GitHub</h3>
-                        <p>github.com/Cardiall7</p>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square seta"></i>
-                </a>
+            <div class="conteudo estreito">
+                <h2>Redes sociais</h2>
+                <p class="intro">Me encontre também por aqui.</p>
+
+                <div class="redes-grid">
+                    <a href="https://www.instagram.com/cardiall7/" target="_blank" rel="noopener" class="rede-card">
+                        <i class="fa-brands fa-instagram"></i>
+                        <div>
+                            <h3>Instagram</h3>
+                            <p>@cardiall7</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square seta"></i>
+                    </a>
+                    <a href="https://github.com/Cardiall7" target="_blank" rel="noopener" class="rede-card">
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>github.com/Cardiall7</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square seta"></i>
+                    </a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="escuro">
         <div>
-            <a href="#inicio" class="logo">DAVI <span>CARDEAL.</span></a>
+            <a href="#inicio" class="marca" aria-label="Voltar ao início"><img src="logo-cardeal.png" alt="Cardeal"></a>
             <p>Portfólio pessoal • Desenvolvimento de Sistemas</p>
         </div>
         <div class="footer-redes">
-            <a href="https://www.instagram.com/cardiall7/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://github.com/Cardiall7" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/cardiall7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Cardiall7" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
         </div>
     </footer>
+
+    <dialog id="cert-dialog" aria-label="Certificado de conclusão">
+        <button type="button" class="cert-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+        <img alt="Certificado de conclusão do curso de Administração com ServiceNow">
+    </dialog>
+
+    <script>
+        (function () {
+            var dialog = document.getElementById('cert-dialog');
+            var abrir = document.querySelector('.cert-abrir');
+            if (!dialog || !abrir) return;
+            abrir.addEventListener('click', function () {
+                dialog.querySelector('img').src = abrir.querySelector('img').src;
+                dialog.showModal();
+            });
+            dialog.addEventListener('click', function (e) {
+                if (e.target === dialog || e.target.closest('.cert-fechar')) dialog.close();
+            });
+        })();
+    </script>
 </body>
 </html>
